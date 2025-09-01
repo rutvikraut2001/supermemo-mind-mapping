@@ -5,6 +5,7 @@ import { PrismaModule } from './prisma/prisma.module';
 import { CardModule } from './card/card.module';
 import { Sm2Module } from './sm2/sm2.module';
 import { ConfigModule } from '@nestjs/config';
+import { UserModule } from 'src/auth/user.module';
 
 @Module({
   imports: [
@@ -12,6 +13,7 @@ import { ConfigModule } from '@nestjs/config';
       isGlobal: true,
     }),
     PrismaModule,
+    UserModule,
     CardModule,
     Sm2Module,
   ],

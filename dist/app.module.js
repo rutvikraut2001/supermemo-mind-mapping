@@ -14,6 +14,7 @@ const prisma_module_1 = require("./prisma/prisma.module");
 const card_module_1 = require("./card/card.module");
 const sm2_module_1 = require("./sm2/sm2.module");
 const config_1 = require("@nestjs/config");
+const user_module_1 = require("./auth/user.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -24,6 +25,7 @@ exports.AppModule = AppModule = __decorate([
                 isGlobal: true,
             }),
             prisma_module_1.PrismaModule,
+            user_module_1.UserModule,
             card_module_1.CardModule,
             sm2_module_1.Sm2Module,
         ],
